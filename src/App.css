@@ -1,0 +1,4 @@
+/* App-level resets — all actual styles live in index.css via Tailwind */
+#root {
+  min-height: 100dvh;
+}
